@@ -1,0 +1,65 @@
+import 'package:flutter/material.dart';
+void main() => runApp(MaterialApp(
+ home: Scaffold(
+ body: SingleChildScrollView(
+ child: Column(
+ children: [
+ // Row Layout Section
+ Padding(
+ padding: const EdgeInsets.all(16.0),
+ child: Row(
+ mainAxisAlignment: MainAxisAlignment.center,
+ children: [
+ Icon(Icons.square, color: Colors.orange),
+ SizedBox(width: 20),
+ Text('Square'),
+ SizedBox(width: 10),
+ Icon(Icons.circle, color: Colors.purple),
+ SizedBox(width: 20),
+ Text('Circle'),
+ ],
+ ),
+),
+ Divider(),
+ // Column Layout Section
+ Padding(
+ padding: const EdgeInsets.all(16.0),
+ child: Column(
+ children: [
+ Icon(Icons.square, color: Colors.orange),
+ SizedBox(height: 20),
+ Text('Square'),
+ SizedBox(height: 10),
+ Icon(Icons.circle, color: Colors.purple),
+ SizedBox(height: 20),
+ Text('Circle'),
+ ],
+ ),
+ ),
+ Divider(),
+ // Simple Text in Scaffold
+ Padding(
+ padding: const EdgeInsets.all(16.0),
+ child: Text(
+ 'Hello Scaffold!!!...',
+ style: TextStyle(fontSize: 18),
+ ),
+ ),
+ Divider(),
+ // ListView inside Column using shrinkWrap
+ ListView(
+ shrinkWrap: true,
+ physics: NeverScrollableScrollPhysics(),
+ children: [
+ ListTile(title: Text('Item 1')),
+ ListTile(title: Text('Item 2')),
+ ListTile(title: Text('Item 3')),
+ ListTile(title: Text('Item 4')),
+ ListTile(title: Text('Item 5')),
+ ],
+ ),
+ ],
+ ),
+ ),
+ ),
+ )); 

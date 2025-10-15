@@ -1,0 +1,41 @@
+import 'package:flutter/material.dart';
+void main() => runApp(
+ MaterialApp(
+ theme:ThemeData(
+ primaryColor:Colors.deepPurple,
+ iconTheme:IconThemeData(color:Colors.deepPurple,size:36),
+ textTheme:TextTheme(
+ bodyMedium:TextStyle(fontWeight:FontWeight.w600,color:Colors.deepPurple),
+ ),
+ ),
+ home:Center(
+ child:Row(
+ mainAxisSize:MainAxisSize.min,
+ children:[
+ CustomIcon(),
+ SizedBox(width:8),
+ CustomText(),
+ ],
+ ),
+ ),
+ ),
+);
+//custom Icon widget
+class CustomIcon extends StatelessWidget {
+ @override
+ Widget build(BuildContext context) {
+ return
+Icon(Icons.star,color:Theme.of(context).iconTheme.color,size:Theme.of(context).iconTheme.
+size);
+ }
+}
+//custom text widget
+class CustomText extends StatelessWidget {
+ @override
+ Widget build(BuildContext context) {
+ return Text(
+ 'Styled by Theme!',
+ style:Theme.of(context).textTheme.bodyMedium,
+ );
+ }
+} 
