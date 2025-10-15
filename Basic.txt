@@ -1,0 +1,65 @@
+void main(){
+ print('Hello World First Program');
+ var str = "welcome";
+ String str2 = "hello";
+ print(str);
+ print(str2);
+ bool mybool=true;
+ //if
+ if(mybool){
+ print("True");
+ }
+ else{
+ print("False");
+ }
+ //for
+ for(int i=1;i<=10;i++){
+ print(i);
+ }
+ int x=5,c=0;
+ for(int i=1;i<=x;i++){
+ if(x%i==0){
+ c+=1;
+ }
+ }
+ if(c==2){print("Prime");}
+ else{ print("Not Prime");}
+ int a = 10,b = 8;
+ print("Addition: ${a+b}");
+ print(add(a,b));
+ print(sub(a,b));
+ print(div(a,b));
+ print(mod(a,b));
+ print(mul(a,b));
+ print(ispalindrome(101));
+ print(ispalindrome(1021));
+}
+int add(int a,int b){
+ return a+b;
+}
+int sub(int a,int b){
+ return a-b;
+}
+int div(int a,int b){
+ return a~/b;
+}
+int mod(int a,int b){
+ return a%b;
+}
+int mul(int a,int b){
+ return a*b;
+}
+String ispalindrome(int n){
+ int r,s= 0,t = n;
+ while(n!=0){
+ r = n%10;
+ s = s*10+r;
+ n = n~/10;
+ }
+ if(s==t){
+ return "$s is Palindrome number";
+ }
+ else{
+ return "Not Palindrome number";
+ }
+} 
